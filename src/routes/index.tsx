@@ -165,9 +165,6 @@ const slides: ReactNode[] = [
           </div>
         ))}
       </div>
-      <a href="mailto:?subject=Reservar%20encontro%20Páscoa%202027" className="slide-body-lg mt-16 inline-block self-start rounded-full bg-primary px-14 py-6 font-extrabold text-primary-foreground transition hover:brightness-110">
-        Reservar encontro
-      </a>
     </Frame>
   </>,
 ];
