@@ -104,7 +104,7 @@ const slides: ReactNode[] = [
   <Frame>
     <div className="grid grid-cols-[1fr_1.3fr] items-center gap-20">
       <div>
-        <h2 className="slide-title">Principal — <span className="text-primary">R$ 200.000</span></h2>
+        <h2 className="slide-title">Pacote <span className="text-primary">Principal</span></h2>
         <p className="slide-subtitle mt-8 text-muted-foreground">Presença máxima até o último minuto</p>
       </div>
       <div className="rounded-3xl bg-cream p-14 text-cream-foreground">
@@ -118,7 +118,7 @@ const slides: ReactNode[] = [
   <Frame>
     <div className="grid grid-cols-[1fr_1.1fr] items-center gap-20">
       <div>
-        <h2 className="slide-title">Secundário — <span className="text-primary">R$ 120.000</span></h2>
+        <h2 className="slide-title">Pacote <span className="text-primary">Secundário</span></h2>
         <p className="slide-subtitle mt-8 text-muted-foreground">Presença qualificada na festa</p>
       </div>
       <div>
